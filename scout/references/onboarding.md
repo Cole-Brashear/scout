@@ -77,7 +77,7 @@ Write the full `profile.md`, then show them a short version:
 
 Name any tension between their answers in a sentence (they prefer startups but left a role for being unstructured) and say how the first batch will test it.
 
-Ask: "What's wrong or missing?" Fix it, set the status line to `Onboarding: complete (YYYY-MM-DD)`, and create `tracker.md` from `assets/tracker-template.md` with the default weekly goal (3 applications and 2 outreach messages; tell them they can change it). Add everything already in motion from question 6 to the pipeline with its stage.
+Ask: "What's wrong or missing?" Fix it, set the status line to `Onboarding: complete (YYYY-MM-DD)`, and create `tracker.md` from `assets/tracker-template.md` with the default weekly goal (3 applications, each with outreach to 1-3 people; tell them they can change it). Add everything already in motion from question 6 to the pipeline with its stage.
 
 Then offer to find their first batch. **The first batch doubles as calibration:** ask them to rate each role 1-5 with a few words why, and update "Learned from reactions" in the profile. Reactions to real postings are more honest than answers to abstract questions.
 

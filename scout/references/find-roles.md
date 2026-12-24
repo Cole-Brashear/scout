@@ -28,6 +28,17 @@ Roughly in order of signal:
 7. **New-grad programs:** rotational, leadership-development and analyst programs at large companies. Search "<company> new grad program 2027" or "<industry> rotational program".
 8. **Job-search connectors,** if the user has one connected (ZipRecruiter offers one, for example). Treat results like any listing: open the original posting before trusting it.
 
+### Set up alerts once
+
+Alerts do the searching between sessions, and early applicants get read. After onboarding, propose 4-8 daily alerts and let the user create or approve each one:
+
+- **LinkedIn:** one alert per direction, joining titles with OR, set to entry level, plus one for the favorite city.
+- **Indeed** for local and big in-house employers.
+- **Wellfound, Built In and Work at a Startup** for startups. Built In allows one category per alert.
+- **Handshake,** with a role filter, or it sends everything.
+
+Suggest an email filter that files them under one label so they stay out of the inbox. Keep the count low; each alert email takes time to read. If the platform can run tasks on a schedule, offer a morning run that reads new alerts, vets them and reports only the top 5.
+
 ## 3. Vet each posting
 
 Read the full posting, not the title. "Entry level" often means 2-5 years.
@@ -35,6 +46,9 @@ Read the full posting, not the title. "Entry level" often means 2-5 years.
 - **Experience:** 0-2 years, or "new grad", "early career", "university graduate", "class of [year]". Read the requirements section; drop roles that require more years or a degree the user doesn't have, unless the posting says "or equivalent experience".
 - **Hard filters:** pay (many states, including California, Colorado, Washington, New York and Illinois, require posted pay ranges), location, arrangement, sponsorship, dealbreakers.
 - **Still open:** confirm on the company's own page or with `jobs.py`. Note any deadline. A role reposted for months may be a ghost listing.
+- **Fresh:** prefer roles posted in the last few days. Skip anything over 2 weeks old unless it has a later deadline or is a formal program.
+- **Not a repeat:** the same job often appears on several boards or under a parent company's name. If the user applied to the company in the last 90 days, skip the same type of role; a clearly different one is fine.
+- **Off-target jobs with entry-level titles:** "associate" also covers retail, warehouse and seasonal work. Titles vary by city too, so read what the job is.
 - **Red flags:** pay mostly commission ("OTE", "uncapped earnings") unless the user wants that; vague staffing-agency postings with no company named; unpaid roles; "rockstar" postings with no real description; any line aimed at AI applicants (show it to the user).
 - **Score it** with the rubric in `profile.md`. Write one line on why it fits, citing the profile ("operate > advise; Denver; $85K over the $70K floor").
 

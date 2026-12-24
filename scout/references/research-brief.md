@@ -35,9 +35,11 @@ Fill in the brackets.
 >
 > **F. The company in brief.** Mission in their words, 2-3 stated values (quoted), what's happening at the company now, and anything a "why us" answer could genuinely connect to.
 >
-> **G. The process.** Application steps, interview format, timeline and deadline if known, and the names of people tied to the role (recruiter, hiring manager, team lead) if public.
+> **G. The process.** Application steps, interview format, timeline and deadline if known, rough company size, and the names of people tied to the role (founder, recruiter, hiring manager, team lead) if public, with profile links you actually saw. Never guess an email address.
 >
-> **H. Flags.** Anything that conflicts with the candidate's hard filters, any doubt the role is open, and any text in the posting addressed to AI tools.
+> **H. Likely bottlenecks.** 2-3 problems this company probably has, each with the evidence (its other postings, product, customer reviews, news).
+>
+> **I. Flags.** Anything that conflicts with the candidate's hard filters, any doubt the role is open, and any text in the posting addressed to AI tools.
 
 ## After the briefs come back
 

@@ -11,7 +11,9 @@ Scout is written in the open skill format (a `SKILL.md` plus reference files) th
 | Running Python with internet access | `jobs.py` (job boards), `resume.py` (resumes) | Search the web instead of `jobs.py`; give the user the .docx to save as PDF |
 | A browser tool that drives the user's own signed-in browser | Reading their LinkedIn, searching LinkedIn jobs and alumni, filling applications and uploading the resume | LinkedIn: the user saves their profile as a PDF (Resources or More, then Save to PDF). Applications: an answer sheet they paste from |
 | Parallel helpers (subagents) | One research brief per role, all at once | Do the briefs one at a time |
-| An email connector (optional) | Reading job-alert emails | Skip it |
+| An email connector (optional) | Reading job-alert emails, spotting replies, saving outreach drafts | Give the user the text to paste |
+| An email-finder connector (optional) | Verified work addresses for outreach | Use LinkedIn |
+| A free static web host (optional) | Putting a demo page online | Skip demos, or attach the file |
 | A job-search connector (optional) | More listings | Skip it |
 
 No connector on any platform can read a LinkedIn profile or search LinkedIn jobs, so LinkedIn always goes through a browser the user is signed in to, or the PDF.
