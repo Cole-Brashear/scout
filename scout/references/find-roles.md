@@ -13,16 +13,22 @@ Go beyond the titles the user named. Each direction goes by many titles, and new
 Roughly in order of signal:
 
 1. **Job-alert emails** (when an email connector is available). Search the past 7 days for alerts from LinkedIn, Handshake, Indeed and company career sites ("new jobs", "job alert", "jobs for you"). Open the roles they point to; don't trust the email's summary.
-2. **Target companies' own job boards.** Many companies post through Greenhouse, Ashby or Lever, which publish a live, dated list of open roles. Use the script:
+2. **Company job boards.** Many companies post through Greenhouse, Ashby or Lever, which publish a live, dated list of open roles. **Start with a scan:** it checks every company in `assets/boards.txt` (about 160) in under a minute, so the user doesn't need to name companies first.
 
    ```bash
-   python3 <skill-dir>/scripts/jobs.py greenhouse:stripe ashby:ramp lever:palantir -k "new grad" -k analyst -l Denver
-   python3 <skill-dir>/scripts/jobs.py detect https://jobs.ashbyhq.com/ramp   # find the ATS and board name from a URL
+   python3 <skill-dir>/scripts/jobs.py scan --entry --max-years 1 -l Chicago -l ", OH" --days 45   # every listed company
+   python3 <skill-dir>/scripts/jobs.py find "Sprout Social"                                        # a company's board, by name
+   python3 <skill-dir>/scripts/jobs.py detect https://www.g2.com/careers                           # or from its careers page
+   python3 <skill-dir>/scripts/jobs.py greenhouse:stripe ashby:ramp -k analyst -l Denver           # chosen boards only
+   python3 <skill-dir>/scripts/jobs.py show <posting link> [ats:board]                             # one full posting
    ```
 
-   The board name is the slug in the company's job links (`job-boards.greenhouse.io/<board>`, `jobs.ashbyhq.com/<board>`, `jobs.lever.co/<board>`). A 404 means the wrong board name or the wrong ATS, not "no openings". Lever dates are when a posting was first created, so evergreen roles can show dates years old while still open; filter Lever results by title, not `--days`. Workday and in-house career sites don't publish a list like this, so read their pages directly. Record each target's `ats:board` in the profile's search plan once found.
+   - `--entry` keeps junior-sounding titles, and `--max-years` reads each match and drops the ones asking for more experience. In testing, half of the "associate" and "specialist" roles in Chicago wanted 2 to 5 years. "Years not stated" means nobody has checked yet, so read the posting.
+   - Few or no results: add `-l remote`, drop `--days`, or widen the titles before telling the user nothing is out there.
+   - The list leans toward tech and national companies. **It misses most hospitals, universities, banks, manufacturers, nonprofits and local employers**, which often use Workday or their own site. For those, and for any city with thin results, use sources 3-7. Add the user's own target companies to the profile's search plan as `ats:board`.
+   - `find` matches on name alone, so check it's the right company. A 404 means the wrong board name or the wrong ATS, not "no openings". Lever dates are when a posting was first created, so evergreen roles can show dates years old while still open; `--days` hides those.
 3. **LinkedIn Jobs** (needs a browser tool with the user signed in to LinkedIn; no connector can search LinkedIn jobs). Filtered search URLs tend to redirect to LinkedIn's AI search, so use a natural-language query instead: `https://www.linkedin.com/jobs/search-results/?keywords=<entry level operations analyst jobs in Denver>`. Descriptions load only after scrolling the page. A posting's "People you can reach out to" box lists alumni and connections, which feeds outreach.
-4. **Web search**, which works without a browser: `site:jobs.lever.co "new grad" analyst Denver`, `site:job-boards.greenhouse.io "2027" "early career"`, `"rotational program" 2027 operations`.
+4. **Web search**, which works without a browser. It returns many expired and aggregator pages, so open the original posting before counting one. Built In's city pages (`builtin.com/jobs/<city>/<category>/entry-level`) are the most useful: `site:jobs.lever.co "new grad" analyst Denver`, `site:job-boards.greenhouse.io "2027" "early career"`, `"rotational program" 2027 operations`.
 5. **Handshake** and the school's career site (the user signs in). Employers there are already recruiting at their school.
 6. **Startups:** Y Combinator's Work at a Startup (workatastartup.com) and Wellfound. Startups hire closer to the start date and rarely run formal new-grad programs, so "0-2 years" roles at seed to Series B companies are fair game.
 7. **New-grad programs:** rotational, leadership-development and analyst programs at large companies. Search "<company> new grad program 2027" or "<industry> rotational program".
@@ -41,12 +47,12 @@ Suggest an email filter that files them under one label so they stay out of the 
 
 ## 3. Vet each posting
 
-Read the full posting, not the title. "Entry level" often means 2-5 years.
+Read the full posting, not the title. "Entry level" often means 2-5 years. `jobs.py show <link>` prints it, with the lines about years, degree, pay, sponsorship and travel first; if it says the role is off the board, drop it.
 
 - **Experience:** 0-2 years, or "new grad", "early career", "university graduate", "class of [year]". Read the requirements section; drop roles that require more years or a degree the user doesn't have, unless the posting says "or equivalent experience".
 - **Hard filters:** pay (many states, including California, Colorado, Washington, New York and Illinois, require posted pay ranges), location, arrangement, sponsorship, dealbreakers.
 - **Still open:** confirm on the company's own page or with `jobs.py`. Note any deadline. A role reposted for months may be a ghost listing.
-- **Fresh:** prefer roles posted in the last few days. Skip anything over 2 weeks old unless it has a later deadline or is a formal program.
+- **Fresh:** prefer roles posted in the last few days. Skip anything over 2 weeks old unless it has a later deadline, is a formal program, or fits very well and is still on the company's own board. From late November through early January few roles are posted, so stretch that to 45 days.
 - **Not a repeat:** the same job often appears on several boards or under a parent company's name. If the user applied to the company in the last 90 days, skip the same type of role; a clearly different one is fine.
 - **Off-target jobs with entry-level titles:** "associate" also covers retail, warehouse and seasonal work. Titles vary by city too, so read what the job is.
 - **Red flags:** pay mostly commission ("OTE", "uncapped earnings") unless the user wants that; vague staffing-agency postings with no company named; unpaid roles; "rockstar" postings with no real description; any line aimed at AI applicants (show it to the user).

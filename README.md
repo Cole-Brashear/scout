@@ -14,7 +14,7 @@ Built for college students and new grads. Works in Claude Code, Cowork and Codex
 
 1. **Setup, about 10 minutes.** Scout reads your resume and LinkedIn first, so it only asks what they can't tell it: what you enjoyed most and least, whose job you'd take, how you like to work, and your limits on location, pay and start date. Seven questions, one at a time, and it pushes back on vague answers.
 2. **Your profile.** Everything lands in `profile.md`: hard filters, ranked directions, a scoring rubric, and a "reading between the lines" section where Scout writes what your answers say that you didn't, with the evidence. You rate your first batch of roles so it can check its read on you.
-3. **Find and vet.** Each week Scout checks your job-alert emails, company job boards, LinkedIn and startup boards, reads every full posting, and keeps only the roles that pass your filters. You confirm the week's batch.
+3. **Find and vet.** Each week Scout scans about 160 company job boards for entry-level roles, checks your job-alert emails, LinkedIn and startup boards, reads every full posting, and keeps only the roles that pass your filters. You confirm the week's batch.
 4. **Research.** One brief per role: the story the ideal candidate's resume tells, which signals you're strong or missing on, and the company's own language.
 5. **Fill the gaps.** Scout asks about things you've probably done but left off your resume. Nothing goes on a resume until you confirm it.
 6. **Tailor.** A one-page resume per role, true line by line, in your own resume's formatting, as .docx and PDF.
