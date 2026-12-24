@@ -20,7 +20,8 @@ Built for college students and new grads. Works in Claude Code, Cowork and Codex
 6. **Tailor.** A one-page resume per role, true line by line, in your own resume's formatting, as .docx and PDF.
 7. **Answers.** "Why us" answers built from the company's stated values and your real reasons, in your voice.
 8. **Apply.** Scout fills the application in your own browser. You add anything personal, tick the legal boxes and submit.
-9. **Outreach.** Warm messages to alumni and people tied to the role, asking for a short call, not a referral. You send them.
+9. **Demo, for your top choices.** A small web page in the company's own look, with a working fix for one problem it likely has. You approve it before it goes online.
+10. **Outreach.** For each role, LinkedIn requests and emails to 1-3 people who matter: alumni, the recruiter, the hiring manager or the founder. Scout only uses verified email addresses, reminds you to follow up once, and leaves the sending to you.
 
 It keeps a tracker of every role and conversation, and it learns from what you pass on.
 
@@ -37,7 +38,7 @@ It keeps a tracker of every role and conversation, and it learns from what you p
 - **One of these AI apps:** Claude Code or Cowork (paid Claude plan), Codex, or ChatGPT with Projects.
 - **A browser Scout can work in, signed in to LinkedIn.** That's the Claude in Chrome extension for Claude Code and Cowork, agent mode in ChatGPT, or a browser tool connected to Codex. Scout uses it to read your LinkedIn, search LinkedIn jobs, find alumni and fill applications. No connector can read LinkedIn, so a browser is the only way in. Without one, save your LinkedIn profile as a PDF (Resources, then Save to PDF), and Scout gives you an answer sheet to paste into applications.
 - **Python 3,** which most Macs already have, for Claude Code, Cowork and Codex. Scout installs the one library it needs the first time it builds a resume. ChatGPT uses its own built-in Python.
-- **Optional:** an email connector, so Scout can read your job-alert emails, and a job-search connector like ZipRecruiter for more listings.
+- **Optional:** an email connector, so Scout can read your job-alert emails and save outreach drafts, an email finder such as Hunter, a free web host for demo pages, and a job-search connector like ZipRecruiter for more listings.
 
 ## Install
 
@@ -94,6 +95,7 @@ Scout keeps everything in that folder, or in the Project on ChatGPT:
 | `tracker.md` | Every role and outreach, its stage, and what's next. |
 | `resumes/` | Your original resume, untouched, plus one tailored version per role. |
 | `research/` | One brief per role, plus your approved answers. |
+| `demos/` | The source for any demo pages. |
 
 They're plain text, so you can read and edit all of them.
 

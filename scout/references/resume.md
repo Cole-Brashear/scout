@@ -7,10 +7,12 @@ Each tailored resume tells the story from the research brief (section A) using o
 - **Every line traces to `facts.md`** or to something the user confirmed in chat this session (save it to `facts.md` right away). No invented numbers, tools or titles. If they asked to keep something general, write it without numbers.
 - **Lead with the strongest proof for this role.** The top third of the page is what a recruiter reads in their first few seconds.
 - **Mirror the posting's language where it's honest** (brief section C). Applicant tracking systems and recruiters both scan for the posting's own words.
-- **One page** for students and new grads.
+- **Tailoring means reframing, not cutting.** Keep every role on the "Core roles" list in `facts.md` and rewrite its bullets in the posting's language. Long-running and leadership roles are strong signal even when they look unrelated.
+- **Explain what a reader won't recognize.** A club captain or RA is clear in one line. A startup, side project or small nonprofit needs a line saying what it is before any bullet about results.
+- **One full page** for students and new grads. Empty space at the bottom reads as thin, so fill it with a second bullet on a strong role, never filler.
 - **No summary or objective line** unless the user wants one. For new grads it usually takes space that proof should fill.
 - **Strong bullets:** start with a verb, say what changed, include the number. "Ran 12 events for 40-80 attendees" beats "Responsible for event planning".
-- **Never edit the base resume** in `resumes/base/`. Every tailored version is a new file.
+- **Never edit the base resume** in `resumes/base/`. Every tailored version is a new file. Its header shows city and state, never a street address.
 - **Name files for the recruiter:** `First-Last-Resume-Company-Role.pdf`. They see the filename.
 
 ## Building it

@@ -1,6 +1,6 @@
 # Tracker
 
-Weekly goal: [3] applications + [2] outreach | Week of: YYYY-MM-DD | This week: [0] applied, [0] outreach
+Weekly goal: [3] applications, each with outreach | Week of: YYYY-MM-DD | This week: [0] applied, [0] outreach
 
 ## Next up
 
@@ -17,9 +17,15 @@ Stages: Found → Vetted → Researched → Resume ready → Filled → Applied 
 
 ## Outreach
 
-| Person | Company | How they're connected | Ask | Sent | Status | Next |
-|---|---|---|---|---|---|---|
-| | | | | | | |
+| Person | Title | Company | Close to the hire? | Profile link | LinkedIn sent | Email sent | Follow up | Status |
+|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | |
+
+## Demos
+
+| Company | Problem it fixes | Link | Date | Sent to |
+|---|---|---|---|---|
+| | | | | |
 
 ## Passed on
 

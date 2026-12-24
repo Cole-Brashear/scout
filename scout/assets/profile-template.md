@@ -86,7 +86,7 @@ Apply at 3.5 or above. Show 3.0-3.5 as a "maybe" with the reason. Skip below 3.0
 
 ## Rhythm
 
-- **Weekly goal:** [3] applications + [2] outreach messages
+- **Weekly goal:** [3] applications, each with outreach to [1-3] people
 - **Hours per week:** [ ]
 - **Timeline notes:** [recruiting season for their targets, deadlines, offers in hand]
 

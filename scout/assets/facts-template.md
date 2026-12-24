@@ -24,6 +24,12 @@ Only confirmed facts go here. Scout puts nothing on a resume or form that isn't 
 - [Confirmed fact or number]
 - [Confirmed fact or number]
 
+## Core roles
+
+The roles that stay on every tailored resume, usually the longest-running ones and any with real leadership. Ask the user to confirm the list.
+
+- [ ]
+
 ## Projects
 
 ### [Project], [Dates]
