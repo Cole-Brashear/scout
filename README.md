@@ -1,7 +1,7 @@
 <p align="center">
-  <a href="media/scout-launch.mp4"><img src="media/scout-launch.gif" alt="Scout launch video: a student gives a vague answer, Scout asks a sharper question, writes a profile, finds roles, tailors a resume, fills the form, and the student clicks Submit" width="800"></a>
+  <a href="https://cole-brashear.github.io/scout/media/scout-launch.mp4"><img src="media/scout-launch.gif" alt="Scout launch video: a student gives a vague answer, Scout asks a sharper question, writes a profile, finds roles, tailors a resume, fills the form, and the student clicks Submit" width="800"></a>
   <br>
-  <a href="media/scout-launch.mp4">Watch with sound</a>
+  <a href="https://cole-brashear.github.io/scout/media/scout-launch.mp4">Watch with sound</a>
 </p>
 
 # Scout
@@ -112,3 +112,7 @@ They're plain text, so you can read and edit all of them.
 ## Status
 
 Beta, and free. Built by Cole Brashear from the process he used for his own new-grad search. Found a bug or a site that breaks it? Open an issue.
+
+## License
+
+[MIT](LICENSE). Use it, change it, share it.
